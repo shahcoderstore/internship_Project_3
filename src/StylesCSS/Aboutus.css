@@ -1,0 +1,287 @@
+.section-about {
+    width: 72%;
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 15rem;
+}
+
+.about-left p {
+    color: rgba(94, 98, 130, 1);
+    font-size: 16px;
+    font-family: sans-serif;
+    font-weight: bolder;
+}
+
+.about-left h1 {
+    color: rgba(20, 24, 62, 1);
+    font-family: "Volkhov";
+    font-size: 50px;
+    width: 80%;
+}
+
+.about-right {
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.about-right p {
+    color: rgba(94, 98, 130, 1);
+    font-size: 16px;
+    font-family: sans-serif;
+    font-weight: bolder;
+    width: 80%;
+}
+
+/* Responsive Design */
+
+/* Large Desktop (1440px and above) */
+@media screen and (min-width: 1440px) {
+    .section-about {
+        width: 70%;
+        padding: 2.5rem;
+        gap: 18rem;
+    }
+    
+    .about-left p {
+        font-size: 18px;
+    }
+    
+    .about-left h1 {
+        font-size: 56px;
+        width: 75%;
+    }
+    
+    .about-right {
+        gap: 1.3rem;
+    }
+    
+    .about-right p {
+        font-size: 17px;
+        width: 75%;
+    }
+}
+
+/* Standard Desktop (1200px - 1440px) */
+@media screen and (max-width: 1440px) {
+    .section-about {
+        width: 75%;
+        gap: 12rem;
+    }
+}
+
+/* Medium Desktop (1024px - 1200px) */
+@media screen and (max-width: 1200px) {
+    .section-about {
+        width: 80%;
+        padding: 1.8rem;
+        gap: 8rem;
+    }
+    
+    .about-left p {
+        font-size: 15px;
+    }
+    
+    .about-left h1 {
+        font-size: 46px;
+        width: 85%;
+    }
+    
+    .about-right p {
+        font-size: 15px;
+        width: 85%;
+    }
+}
+
+/* Small Desktop / Large Tablet (900px - 1024px) */
+@media screen and (max-width: 1024px) {
+    .section-about {
+        width: 85%;
+        padding: 1.5rem;
+        gap: 5rem;
+    }
+    
+    .about-left p {
+        font-size: 14px;
+    }
+    
+    .about-left h1 {
+        font-size: 42px;
+        width: 90%;
+    }
+    
+    .about-right {
+        gap: 0.9rem;
+    }
+    
+    .about-right p {
+        font-size: 14px;
+        width: 90%;
+    }
+}
+
+/* Tablet (768px - 900px) */
+@media screen and (max-width: 900px) {
+    .section-about {
+        width: 90%;
+        padding: 1.5rem;
+        flex-direction: column;
+        gap: 3rem;
+        align-items: flex-start;
+    }
+    
+    .about-left {
+        width: 100%;
+    }
+    
+    .about-left p {
+        font-size: 14px;
+    }
+    
+    .about-left h1 {
+        font-size: 38px;
+        width: 95%;
+    }
+    
+    .about-right {
+        width: 100%;
+        gap: 1rem;
+    }
+    
+    .about-right p {
+        font-size: 14px;
+        width: 95%;
+        line-height: 1.6;
+    }
+}
+
+/* Mobile Landscape / Small Tablet (600px - 768px) */
+@media screen and (max-width: 768px) {
+    .section-about {
+        width: 92%;
+        padding: 1.3rem;
+        gap: 2.5rem;
+    }
+    
+    .about-left p {
+        font-size: 13px;
+    }
+    
+    .about-left h1 {
+        font-size: 34px;
+        width: 100%;
+    }
+    
+    .about-right {
+        gap: 0.9rem;
+    }
+    
+    .about-right p {
+        font-size: 13px;
+        width: 100%;
+        line-height: 1.5;
+    }
+}
+
+/* Mobile Portrait (480px - 600px) */
+@media screen and (max-width: 600px) {
+    .section-about {
+        width: 94%;
+        padding: 1.2rem;
+        gap: 2rem;
+    }
+    
+    .about-left p {
+        font-size: 12px;
+    }
+    
+    .about-left h1 {
+        font-size: 30px;
+        line-height: 1.2;
+    }
+    
+    .about-right {
+        gap: 0.8rem;
+    }
+    
+    .about-right p {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+}
+
+/* Small Mobile (375px - 480px) */
+@media screen and (max-width: 480px) {
+    .section-about {
+        width: 96%;
+        padding: 1rem;
+        gap: 1.8rem;
+    }
+    
+    .about-left p {
+        font-size: 11px;
+    }
+    
+    .about-left h1 {
+        font-size: 26px;
+        line-height: 1.2;
+    }
+    
+    .about-right {
+        gap: 0.7rem;
+    }
+    
+    .about-right p {
+        font-size: 11px;
+        line-height: 1.5;
+        font-weight: 600;
+    }
+}
+
+/* Extra Small Mobile (up to 375px) */
+@media screen and (max-width: 375px) {
+    .section-about {
+        width: 98%;
+        padding: 0.8rem;
+        gap: 1.5rem;
+    }
+    
+    .about-left p {
+        font-size: 10px;
+    }
+    
+    .about-left h1 {
+        font-size: 24px;
+        line-height: 1.2;
+    }
+    
+    .about-right {
+        gap: 0.6rem;
+    }
+    
+    .about-right p {
+        font-size: 10px;
+        line-height: 1.4;
+        font-weight: 600;
+    }
+}
+
+/* Landscape Mode Adjustment for Mobile Devices */
+@media screen and (max-height: 600px) and (orientation: landscape) {
+    .section-about {
+        padding: 1rem;
+        gap: 2rem;
+    }
+    
+    .about-left h1 {
+        font-size: 28px;
+    }
+    
+    .about-right p {
+        line-height: 1.4;
+    }
+}

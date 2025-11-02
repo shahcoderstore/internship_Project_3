@@ -1,0 +1,376 @@
+.steps-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: row;
+    width: 80%;
+    margin: 3rem 0;
+}
+
+.steps-left {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    gap: 2rem;
+    width: 50%;
+}
+
+.steps-left p {
+    color: rgba(94, 98, 130, 1);
+    font-size: 16px;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+.steps-left h1 {
+    color: rgba(20, 24, 62, 1);
+    font-family: "Volkhov";
+    font-size: 50px;
+    width: 60%;
+}
+
+.steps-left-sec p {
+    font-size: 14px;
+    color: rgba(94, 98, 130, 1);
+}
+
+.steps-left-sec span {
+    font-size: 12px;
+    color: rgba(94, 98, 130, 1);
+}
+
+.steps-right {
+    width: 400px;
+    box-shadow: 0 0 0.1cm;
+    padding: 10px;
+    border-radius: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.steps-right p {
+    font-size: 14px;
+    font-family: sans-serif;
+    color: rgba(132, 130, 154, 1);
+}
+
+/* Responsive Design */
+
+/* Large Desktop (1440px and above) */
+@media screen and (min-width: 1440px) {
+    .steps-section {
+        width: 75%;
+        margin: 4rem 0;
+    }
+    
+    .steps-left {
+        gap: 2.5rem;
+    }
+    
+    .steps-left p {
+        font-size: 18px;
+    }
+    
+    .steps-left h1 {
+        font-size: 56px;
+    }
+    
+    .steps-left-sec p {
+        font-size: 15px;
+    }
+    
+    .steps-left-sec span {
+        font-size: 13px;
+    }
+    
+    .steps-right {
+        width: 450px;
+        padding: 15px;
+        gap: 2.5rem;
+    }
+    
+    .steps-right p {
+        font-size: 15px;
+    }
+}
+
+/* Standard Desktop (1024px - 1440px) */
+@media screen and (max-width: 1440px) {
+    .steps-section {
+        width: 85%;
+    }
+}
+
+/* Small Desktop / Large Tablet (900px - 1024px) */
+@media screen and (max-width: 1024px) {
+    .steps-section {
+        width: 90%;
+        margin: 2.5rem 0;
+        gap: 2rem;
+    }
+    
+    .steps-left {
+        width: 48%;
+        gap: 1.8rem;
+    }
+    
+    .steps-left p {
+        font-size: 15px;
+    }
+    
+    .steps-left h1 {
+        font-size: 42px;
+        width: 70%;
+    }
+    
+    .steps-left-sec p {
+        font-size: 13px;
+    }
+    
+    .steps-left-sec span {
+        font-size: 11px;
+    }
+    
+    .steps-right {
+        width: 350px;
+        padding: 12px;
+        gap: 1.5rem;
+    }
+    
+    .steps-right p {
+        font-size: 13px;
+    }
+}
+
+/* Tablet (768px - 900px) */
+@media screen and (max-width: 900px) {
+    .steps-section {
+        flex-direction: column;
+        width: 92%;
+        margin: 2rem 0;
+        gap: 3rem;
+    }
+    
+    .steps-left {
+        width: 100%;
+        align-items: center;
+        text-align: center;
+        gap: 1.5rem;
+    }
+    
+    .steps-left p {
+        font-size: 14px;
+    }
+    
+    .steps-left h1 {
+        font-size: 38px;
+        width: 80%;
+    }
+    
+    .steps-left-sec {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .steps-left-sec p {
+        font-size: 13px;
+    }
+    
+    .steps-left-sec span {
+        font-size: 11px;
+    }
+    
+    .steps-right {
+        width: 100%;
+        max-width: 450px;
+        padding: 15px;
+        gap: 1.8rem;
+    }
+    
+    .steps-right p {
+        font-size: 13px;
+    }
+}
+
+/* Mobile Landscape / Small Tablet (600px - 768px) */
+@media screen and (max-width: 768px) {
+    .steps-section {
+        width: 94%;
+        margin: 1.8rem 0;
+        gap: 2.5rem;
+    }
+    
+    .steps-left {
+        gap: 1.3rem;
+    }
+    
+    .steps-left p {
+        font-size: 13px;
+    }
+    
+    .steps-left h1 {
+        font-size: 34px;
+        width: 85%;
+    }
+    
+    .steps-left-sec p {
+        font-size: 12px;
+    }
+    
+    .steps-left-sec span {
+        font-size: 10px;
+    }
+    
+    .steps-right {
+        max-width: 400px;
+        padding: 12px;
+        gap: 1.5rem;
+    }
+    
+    .steps-right p {
+        font-size: 12px;
+    }
+}
+
+/* Mobile Portrait (480px - 600px) */
+@media screen and (max-width: 600px) {
+    .steps-section {
+        width: 95%;
+        margin: 1.5rem 0;
+        gap: 2rem;
+    }
+    
+    .steps-left {
+        gap: 1.2rem;
+    }
+    
+    .steps-left p {
+        font-size: 12px;
+    }
+    
+    .steps-left h1 {
+        font-size: 30px;
+        width: 90%;
+    }
+    
+    .steps-left-sec p {
+        font-size: 11px;
+        line-height: 1.5;
+    }
+    
+    .steps-left-sec span {
+        font-size: 10px;
+    }
+    
+    .steps-right {
+        max-width: 100%;
+        padding: 12px;
+        gap: 1.3rem;
+    }
+    
+    .steps-right p {
+        font-size: 11px;
+    }
+}
+
+/* Small Mobile (375px - 480px) */
+@media screen and (max-width: 480px) {
+    .steps-section {
+        width: 96%;
+        margin: 1.3rem 0;
+        gap: 1.8rem;
+    }
+    
+    .steps-left {
+        gap: 1rem;
+    }
+    
+    .steps-left p {
+        font-size: 11px;
+    }
+    
+    .steps-left h1 {
+        font-size: 26px;
+        width: 95%;
+    }
+    
+    .steps-left-sec p {
+        font-size: 11px;
+    }
+    
+    .steps-left-sec span {
+        font-size: 9px;
+    }
+    
+    .steps-right {
+        padding: 10px;
+        gap: 1.2rem;
+        border-radius: 10px;
+    }
+    
+    .steps-right p {
+        font-size: 11px;
+    }
+}
+
+/* Extra Small Mobile (up to 375px) */
+@media screen and (max-width: 375px) {
+    .steps-section {
+        width: 98%;
+        margin: 1rem 0;
+        gap: 1.5rem;
+    }
+    
+    .steps-left {
+        gap: 0.9rem;
+    }
+    
+    .steps-left p {
+        font-size: 10px;
+    }
+    
+    .steps-left h1 {
+        font-size: 24px;
+        width: 100%;
+    }
+    
+    .steps-left-sec p {
+        font-size: 10px;
+        line-height: 1.4;
+    }
+    
+    .steps-left-sec span {
+        font-size: 9px;
+    }
+    
+    .steps-right {
+        padding: 10px;
+        gap: 1rem;
+        border-radius: 8px;
+    }
+    
+    .steps-right p {
+        font-size: 10px;
+    }
+}
+
+/* Landscape Mode Adjustment for Mobile Devices */
+@media screen and (max-height: 600px) and (orientation: landscape) {
+    .steps-section {
+        margin: 1rem 0;
+        gap: 1.5rem;
+    }
+    
+    .steps-left h1 {
+        font-size: 28px;
+    }
+    
+    .steps-right {
+        gap: 1rem;
+        padding: 8px;
+    }
+}

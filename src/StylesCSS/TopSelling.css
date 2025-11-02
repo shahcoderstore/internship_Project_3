@@ -1,0 +1,343 @@
+.section-topselling {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    align-items: center;
+    justify-content: center;
+}
+
+.section-topselling p {
+    color: rgba(94, 98, 130, 1);
+    font-size: 16px;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+.section-topselling h1 {
+    color: rgba(20, 24, 62, 1);
+    font-family: "Volkhov";
+    font-size: 40px;
+}
+
+.topselling-con {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.topselling-sec {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.topselling-sec img {
+    object-fit: contain;
+    width: 400px;
+    height: 500px;
+}
+
+.topselling-down {
+    position: absolute;
+    top: 80%;
+    left: 0%;
+    margin: 0px auto;
+    transform: translate(50%);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    width: 50%;
+    gap: 1rem;
+    color: rgba(94, 98, 130, 1);
+}
+
+.topselling-down-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+}
+
+/* Responsive Design */
+
+/* Large Desktop (1440px and above) */
+@media screen and (min-width: 1440px) {
+    .section-topselling {
+        gap: 3.5rem;
+    }
+    
+    .section-topselling p {
+        font-size: 18px;
+    }
+    
+    .section-topselling h1 {
+        font-size: 48px;
+    }
+    
+    .topselling-sec img {
+        width: 450px;
+        height: 550px;
+    }
+    
+    .topselling-down {
+        width: 45%;
+        gap: 1.2rem;
+    }
+}
+
+/* Standard Desktop (1024px - 1440px) */
+@media screen and (max-width: 1440px) {
+    .topselling-con {
+        gap: 2rem;
+    }
+}
+
+/* Small Desktop / Large Tablet (900px - 1024px) */
+@media screen and (max-width: 1024px) {
+    .section-topselling {
+        gap: 2.5rem;
+    }
+    
+    .section-topselling p {
+        font-size: 15px;
+    }
+    
+    .section-topselling h1 {
+        font-size: 36px;
+    }
+    
+    .topselling-con {
+        gap: 1.5rem;
+        flex-wrap: wrap;
+        width: 95%;
+    }
+    
+    .topselling-sec {
+        flex: 0 0 calc(50% - 0.75rem);
+    }
+    
+    .topselling-sec img {
+        width: 100%;
+        max-width: 350px;
+        height: 450px;
+    }
+    
+    .topselling-down {
+        width: 55%;
+        gap: 0.8rem;
+        font-size: 14px;
+    }
+    
+    .topselling-down-top {
+        gap: 2rem;
+    }
+}
+
+/* Tablet (768px - 900px) */
+@media screen and (max-width: 900px) {
+    .section-topselling {
+        gap: 2rem;
+        padding: 0 1rem;
+    }
+    
+    .section-topselling p {
+        font-size: 14px;
+        text-align: center;
+    }
+    
+    .section-topselling h1 {
+        font-size: 32px;
+        text-align: center;
+    }
+    
+    .topselling-con {
+        flex-direction: column;
+        gap: 3rem;
+        width: 100%;
+    }
+    
+    .topselling-sec {
+        flex: 0 0 100%;
+        width: 100%;
+    }
+    
+    .topselling-sec img {
+        width: 90%;
+        max-width: 380px;
+        height: 480px;
+    }
+    
+    .topselling-down {
+        width: 60%;
+        top: 78%;
+        gap: 0.8rem;
+        font-size: 13px;
+    }
+    
+    .topselling-down-top {
+        gap: 1.5rem;
+    }
+}
+
+/* Mobile Landscape / Small Tablet (600px - 768px) */
+@media screen and (max-width: 768px) {
+    .section-topselling {
+        gap: 1.8rem;
+    }
+    
+    .section-topselling p {
+        font-size: 13px;
+    }
+    
+    .section-topselling h1 {
+        font-size: 28px;
+    }
+    
+    .topselling-con {
+        gap: 2.5rem;
+    }
+    
+    .topselling-sec img {
+        max-width: 340px;
+        height: 440px;
+    }
+    
+    .topselling-down {
+        width: 65%;
+        top: 76%;
+        gap: 0.7rem;
+        font-size: 12px;
+    }
+    
+    .topselling-down-top {
+        gap: 1.2rem;
+        flex-wrap: wrap;
+    }
+}
+
+/* Mobile Portrait (480px - 600px) */
+@media screen and (max-width: 600px) {
+    .section-topselling {
+        gap: 1.5rem;
+        padding: 0 0.8rem;
+    }
+    
+    .section-topselling p {
+        font-size: 12px;
+    }
+    
+    .section-topselling h1 {
+        font-size: 26px;
+    }
+    
+    .topselling-con {
+        gap: 2rem;
+    }
+    
+    .topselling-sec img {
+        max-width: 300px;
+        height: 400px;
+    }
+    
+    .topselling-down {
+        width: 70%;
+        top: 75%;
+        gap: 0.6rem;
+        font-size: 11px;
+        padding: 0 0.5rem;
+    }
+    
+    .topselling-down-top {
+        gap: 1rem;
+        font-size: 11px;
+    }
+}
+
+/* Small Mobile (375px - 480px) */
+@media screen and (max-width: 480px) {
+    .section-topselling {
+        gap: 1.3rem;
+    }
+    
+    .section-topselling p {
+        font-size: 11px;
+    }
+    
+    .section-topselling h1 {
+        font-size: 24px;
+    }
+    
+    .topselling-con {
+        gap: 1.8rem;
+    }
+    
+    .topselling-sec img {
+        max-width: 280px;
+        height: 360px;
+    }
+    
+    .topselling-down {
+        width: 75%;
+        top: 74%;
+        gap: 0.5rem;
+        font-size: 10px;
+    }
+    
+    .topselling-down-top {
+        gap: 0.8rem;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* Extra Small Mobile (up to 375px) */
+@media screen and (max-width: 375px) {
+    .section-topselling {
+        gap: 1rem;
+    }
+    
+    .section-topselling p {
+        font-size: 10px;
+    }
+    
+    .section-topselling h1 {
+        font-size: 22px;
+    }
+    
+    .topselling-con {
+        gap: 1.5rem;
+    }
+    
+    .topselling-sec img {
+        max-width: 260px;
+        height: 340px;
+    }
+    
+    .topselling-down {
+        width: 80%;
+        top: 73%;
+        gap: 0.4rem;
+        font-size: 9px;
+    }
+    
+    .topselling-down-top {
+        gap: 0.5rem;
+    }
+}
+
+/* Landscape Mode Adjustment for Mobile Devices */
+@media screen and (max-height: 600px) and (orientation: landscape) {
+    .section-topselling {
+        gap: 1.5rem;
+    }
+    
+    .topselling-sec img {
+        height: 320px;
+    }
+    
+    .topselling-down {
+        top: 70%;
+    }
+}

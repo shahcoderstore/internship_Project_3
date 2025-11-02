@@ -1,0 +1,135 @@
+.sponcers {
+    display: flex;
+    align-items: center;
+    width: 70%;
+    justify-content: space-evenly;
+}
+
+/* Responsive Design */
+
+/* Large Desktop (1440px and above) */
+@media screen and (min-width: 1440px) {
+    .sponcers {
+        width: 65%;
+        gap: 2rem;
+    }
+}
+
+/* Standard Desktop (1200px - 1440px) */
+@media screen and (max-width: 1440px) {
+    .sponcers {
+        width: 72%;
+        gap: 1.5rem;
+    }
+}
+
+/* Medium Desktop (1024px - 1200px) */
+@media screen and (max-width: 1200px) {
+    .sponcers {
+        width: 78%;
+        gap: 1.2rem;
+    }
+}
+
+/* Small Desktop / Large Tablet (900px - 1024px) */
+@media screen and (max-width: 1024px) {
+    .sponcers {
+        width: 85%;
+        gap: 1rem;
+        flex-wrap: wrap;
+    }
+}
+
+/* Tablet (768px - 900px) */
+@media screen and (max-width: 900px) {
+    .sponcers {
+        width: 90%;
+        gap: 1.5rem;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 1rem 0;
+    }
+}
+
+/* Mobile Landscape / Small Tablet (600px - 768px) */
+@media screen and (max-width: 768px) {
+    .sponcers {
+        width: 92%;
+        gap: 1.3rem;
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+}
+
+/* Mobile Portrait (480px - 600px) */
+@media screen and (max-width: 600px) {
+    .sponcers {
+        width: 94%;
+        gap: 1.2rem;
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+}
+
+/* Small Mobile (375px - 480px) */
+@media screen and (max-width: 480px) {
+    .sponcers {
+        width: 96%;
+        gap: 1rem;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 0.8rem;
+    }
+}
+
+/* Extra Small Mobile (up to 375px) */
+@media screen and (max-width: 375px) {
+    .sponcers {
+        width: 98%;
+        gap: 0.8rem;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        padding: 0.5rem;
+    }
+}
+
+/* Optional: If sponsors have logos/images, add these responsive rules */
+.sponcers img,
+.sponcers svg,
+.sponcers > * {
+    max-width: 150px;
+    height: auto;
+    object-fit: contain;
+}
+
+@media screen and (max-width: 1024px) {
+    .sponcers img,
+    .sponcers svg,
+    .sponcers > * {
+        max-width: 130px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .sponcers img,
+    .sponcers svg,
+    .sponcers > * {
+        max-width: 110px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .sponcers img,
+    .sponcers svg,
+    .sponcers > * {
+        max-width: 90px;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    .sponcers img,
+    .sponcers svg,
+    .sponcers > * {
+        max-width: 75px;
+    }
+}

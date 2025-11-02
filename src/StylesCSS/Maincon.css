@@ -1,0 +1,434 @@
+.section-main {
+    position: relative;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 3rem;
+}
+
+.main-reaper {
+    top: 9rem;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 86%;
+    height: 80vh;
+}
+
+.main-reaper .left-main {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 2rem;
+    position: relative;
+    width: 40%;
+}
+
+.main-reaper .left-main .lines-design {
+    position: absolute;
+    right: 90px;
+    top: 119px;
+}
+
+.main-reaper .left-main h6 {
+    color: rgba(223, 105, 81, 1);
+    font-weight: bolder;
+    font-size: 14px;
+}
+
+.main-reaper .left-main h1 {
+    color: rgba(24, 30, 75, 1);
+    font-weight: bold;
+    font-family: "Volkhov";
+    line-height: 90px;
+    font-size: 84px;
+}
+
+.main-reaper .left-main p {
+    color: rgba(94, 98, 130, 1);
+    font-family: 'Poppins';
+    line-height: 30px;
+    width: 70%;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.left-main-btn {
+    width: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.left-main-btn button {
+    padding: 0.6rem 1rem;
+    background-color: rgba(241, 165, 1, 1);
+    color: white;
+    border: 1px solid white;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.IoIosPlay {
+    color: white;
+    background-color: rgba(223, 105, 81, 1);
+    width: 50px;
+    text-align: center;
+    height: 40px;
+    border-radius: 450%;
+}
+
+.left-main-btn span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-size: 14px;
+    font-weight: bold;
+    color: rgba(104, 109, 119, 1);
+}
+
+.right-main {
+    width: 50%;
+}
+
+.right-main img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    text-align: center;
+}
+
+/* Responsive Design */
+
+/* Large Desktop (1440px and above) */
+@media screen and (min-width: 1440px) {
+    .main-reaper .left-main h1 {
+        font-size: 90px;
+        line-height: 100px;
+    }
+    
+    .main-reaper .left-main .lines-design {
+        right: 60px;
+        top: 130px;
+    }
+}
+
+/* Standard Desktop (1024px - 1440px) */
+@media screen and (max-width: 1440px) {
+    .main-reaper .left-main h1 {
+        font-size: 72px;
+        line-height: 80px;
+    }
+    
+    .main-reaper .left-main .lines-design {
+        right: 70px;
+        top: 100px;
+    }
+}
+
+/* Small Desktop / Large Tablet (900px - 1024px) */
+@media screen and (max-width: 1024px) {
+    .section-main {
+        height: auto;
+        min-height: 100vh;
+        margin-bottom: 2rem;
+    }
+    
+    .main-reaper {
+        top: 7rem;
+        width: 90%;
+        height: auto;
+        min-height: 75vh;
+    }
+    
+    .main-reaper .left-main {
+        width: 45%;
+        gap: 1.5rem;
+    }
+    
+    .main-reaper .left-main h6 {
+        font-size: 13px;
+    }
+    
+    .main-reaper .left-main h1 {
+        font-size: 58px;
+        line-height: 65px;
+    }
+    
+    .main-reaper .left-main p {
+        width: 85%;
+        font-size: 13px;
+        line-height: 26px;
+    }
+    
+    .main-reaper .left-main .lines-design {
+        right: 50px;
+        top: 80px;
+        transform: scale(0.8);
+    }
+    
+    .left-main-btn {
+        width: 75%;
+    }
+    
+    .left-main-btn button {
+        padding: 0.5rem 0.9rem;
+        font-size: 14px;
+    }
+    
+    .IoIosPlay {
+        width: 45px;
+        height: 36px;
+    }
+    
+    .left-main-btn span {
+        font-size: 13px;
+    }
+    
+    .right-main {
+        width: 48%;
+    }
+}
+
+/* Tablet (768px - 900px) */
+@media screen and (max-width: 900px) {
+    .main-reaper {
+        top: 6rem;
+        flex-direction: column;
+        justify-content: center;
+        gap: 3rem;
+        height: auto;
+        padding: 2rem 0;
+    }
+    
+    .main-reaper .left-main {
+        width: 100%;
+        align-items: center;
+        text-align: center;
+        gap: 1.5rem;
+    }
+    
+    .main-reaper .left-main h6 {
+        font-size: 12px;
+    }
+    
+    .main-reaper .left-main h1 {
+        font-size: 52px;
+        line-height: 58px;
+    }
+    
+    .main-reaper .left-main p {
+        width: 90%;
+        font-size: 13px;
+        line-height: 24px;
+    }
+    
+    .main-reaper .left-main .lines-design {
+        display: none;
+    }
+    
+    .left-main-btn {
+        width: 80%;
+        justify-content: center;
+        gap: 1.5rem;
+    }
+    
+    .left-main-btn button {
+        padding: 0.5rem 1rem;
+        font-size: 13px;
+    }
+    
+    .IoIosPlay {
+        width: 42px;
+        height: 34px;
+    }
+    
+    .left-main-btn span {
+        font-size: 12px;
+    }
+    
+    .right-main {
+        width: 80%;
+    }
+}
+
+/* Mobile Landscape / Small Tablet (600px - 768px) */
+@media screen and (max-width: 768px) {
+    .section-main {
+        margin-bottom: 1.5rem;
+    }
+    
+    .main-reaper {
+        top: 5rem;
+        width: 92%;
+        gap: 2rem;
+    }
+    
+    .main-reaper .left-main {
+        gap: 1.2rem;
+    }
+    
+    .main-reaper .left-main h6 {
+        font-size: 11px;
+    }
+    
+    .main-reaper .left-main h1 {
+        font-size: 44px;
+        line-height: 50px;
+    }
+    
+    .main-reaper .left-main p {
+        width: 95%;
+        font-size: 12px;
+        line-height: 22px;
+    }
+    
+    .left-main-btn {
+        width: 90%;
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .left-main-btn button {
+        width: 100%;
+        padding: 0.6rem 1rem;
+        font-size: 14px;
+    }
+    
+    .left-main-btn span {
+        font-size: 13px;
+    }
+    
+    .IoIosPlay {
+        width: 40px;
+        height: 32px;
+    }
+    
+    .right-main {
+        width: 85%;
+    }
+}
+
+/* Mobile Portrait (480px - 600px) */
+@media screen and (max-width: 600px) {
+    .main-reaper {
+        top: 4.5rem;
+        width: 94%;
+    }
+    
+    .main-reaper .left-main h1 {
+        font-size: 38px;
+        line-height: 44px;
+    }
+    
+    .main-reaper .left-main p {
+        width: 100%;
+        font-size: 11px;
+        line-height: 20px;
+    }
+    
+    .right-main {
+        width: 90%;
+    }
+}
+
+/* Small Mobile (375px - 480px) */
+@media screen and (max-width: 480px) {
+    .section-main {
+        margin-bottom: 1rem;
+    }
+    
+    .main-reaper {
+        top: 4rem;
+        width: 95%;
+        gap: 1.5rem;
+    }
+    
+    .main-reaper .left-main {
+        gap: 1rem;
+    }
+    
+    .main-reaper .left-main h6 {
+        font-size: 10px;
+    }
+    
+    .main-reaper .left-main h1 {
+        font-size: 32px;
+        line-height: 38px;
+    }
+    
+    .main-reaper .left-main p {
+        font-size: 11px;
+        line-height: 19px;
+        font-weight: 500;
+    }
+    
+    .left-main-btn {
+        width: 100%;
+    }
+    
+    .left-main-btn button {
+        padding: 0.5rem 0.8rem;
+        font-size: 13px;
+    }
+    
+    .left-main-btn span {
+        font-size: 12px;
+    }
+    
+    .IoIosPlay {
+        width: 38px;
+        height: 30px;
+    }
+    
+    .right-main {
+        width: 95%;
+    }
+}
+
+/* Extra Small Mobile (up to 375px) */
+@media screen and (max-width: 375px) {
+    .main-reaper {
+        top: 3.5rem;
+    }
+    
+    .main-reaper .left-main h6 {
+        font-size: 9px;
+    }
+    
+    .main-reaper .left-main h1 {
+        font-size: 28px;
+        line-height: 34px;
+    }
+    
+    .main-reaper .left-main p {
+        font-size: 10px;
+        line-height: 18px;
+    }
+    
+    .left-main-btn button {
+        padding: 0.5rem 0.7rem;
+        font-size: 12px;
+    }
+    
+    .left-main-btn span {
+        font-size: 11px;
+        gap: 0.3rem;
+    }
+    
+    .IoIosPlay {
+        width: 35px;
+        height: 28px;
+    }
+    
+    .right-main {
+        width: 100%;
+    }
+}

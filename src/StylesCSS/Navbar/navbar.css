@@ -1,0 +1,235 @@
+.navbar-section {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    flex-direction: row;
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    min-height: 9rem;
+}
+
+.navbar-section svg {
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    z-index: -200;
+}
+
+.leftside-nav {
+    width: 9rem;
+    height: 3rem;
+    position: absolute;
+    left: 7%;
+}
+
+.leftside-nav svg {
+    position: absolute;
+}
+
+.leftside-nav .text {
+    z-index: 100;
+}
+
+.leftside-nav .design {
+    left: 6.4rem;
+    top: 0.9rem;
+}
+
+.rightside-nav {
+    height: auto;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 60%;
+    right: 7%;
+    color: rgba(33, 40, 50, 1);
+    font-size: 17px;
+    font-family: "Google Sans";
+}
+
+.rightside-nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 3rem;
+}
+
+.rightside-nav ul li {
+    list-style: none;
+}
+
+.rightside-nav ul li button {
+    padding: 0.5rem 1.6rem;
+    background-color: rgba(255, 241, 218, 1);
+    font-size: 15px;
+    text-align: center;
+}
+
+/* Responsive Design */
+
+/* Tablets and smaller laptops (768px - 1024px) */
+@media screen and (max-width: 1024px) {
+    .navbar-section {
+        min-height: 7rem;
+    }
+    
+    .leftside-nav {
+        left: 5%;
+        width: 8rem;
+    }
+    
+    .leftside-nav .design {
+        left: 5.5rem;
+    }
+    
+    .rightside-nav {
+        width: 65%;
+        right: 5%;
+        font-size: 16px;
+    }
+    
+    .rightside-nav ul {
+        gap: 2rem;
+    }
+    
+    .rightside-nav ul li button {
+        padding: 0.4rem 1.3rem;
+        font-size: 14px;
+    }
+}
+
+/* Tablets (768px - 900px) */
+@media screen and (max-width: 900px) {
+    .navbar-section {
+        min-height: 6rem;
+    }
+    
+    .leftside-nav {
+        left: 4%;
+        width: 7rem;
+        height: 2.5rem;
+    }
+    
+    .leftside-nav .design {
+        left: 4.8rem;
+        top: 0.7rem;
+    }
+    
+    .rightside-nav {
+        width: 70%;
+        right: 4%;
+        font-size: 15px;
+    }
+    
+    .rightside-nav ul {
+        gap: 1.5rem;
+    }
+    
+    .rightside-nav ul li button {
+        padding: 0.4rem 1.2rem;
+        font-size: 13px;
+    }
+}
+
+/* Mobile devices (up to 768px) */
+@media screen and (max-width: 768px) {
+    .navbar-section {
+        min-height: 5rem;
+        justify-content: space-between;
+        padding: 0 1rem;
+    }
+    
+    .leftside-nav {
+        left: 3%;
+        width: 6rem;
+        height: 2rem;
+    }
+    
+    .leftside-nav .design {
+        left: 4rem;
+        top: 0.5rem;
+    }
+    
+    .rightside-nav {
+        position: relative;
+        width: auto;
+        right: auto;
+        font-size: 14px;
+    }
+    
+    .rightside-nav ul {
+        gap: 1rem;
+    }
+    
+    .rightside-nav ul li button {
+        padding: 0.3rem 1rem;
+        font-size: 12px;
+    }
+}
+
+/* Small mobile devices (up to 480px) */
+@media screen and (max-width: 480px) {
+    .navbar-section {
+        min-height: 4.5rem;
+        flex-wrap: wrap;
+    }
+    
+    .leftside-nav {
+        left: 2%;
+        width: 5rem;
+        height: 1.8rem;
+    }
+    
+    .leftside-nav .design {
+        left: 3.5rem;
+        top: 0.4rem;
+    }
+    
+    .rightside-nav {
+        font-size: 13px;
+    }
+    
+    .rightside-nav ul {
+        gap: 0.5rem;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+    
+    .rightside-nav ul li button {
+        padding: 0.25rem 0.8rem;
+        font-size: 11px;
+    }
+}
+
+/* Extra small devices (up to 375px) */
+@media screen and (max-width: 375px) {
+    .navbar-section {
+        min-height: 4rem;
+    }
+    
+    .leftside-nav {
+        width: 4.5rem;
+        height: 1.5rem;
+    }
+    
+    .leftside-nav .design {
+        left: 3rem;
+        top: 0.3rem;
+    }
+    
+    .rightside-nav {
+        font-size: 12px;
+    }
+    
+    .rightside-nav ul {
+        gap: 0.3rem;
+    }
+    
+    .rightside-nav ul li button {
+        padding: 0.2rem 0.6rem;
+        font-size: 10px;
+    }
+}

@@ -1,0 +1,307 @@
+.section-subsceibe {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+
+.section-subsceibe p {
+    font-size: 35px;
+    width: 55%;
+    line-height: 54px;
+    text-align: center;
+    color: rgba(94, 98, 130, 1);
+    font-weight: bold;
+}
+
+.subsceibe-down {
+    display: flex;
+    width: 35%;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.subsceibe-down button {
+    background-color: rgba(255, 148, 109, 1);
+    color: white;
+    padding: 1rem 2.5rem;
+    border-radius: 6px;
+    border: none;
+}
+
+.subsceibe-down input {
+    padding: 1rem 2.5rem;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+
+/* Large Desktop (1440px and above) */
+@media screen and (min-width: 1440px) {
+    .section-subsceibe {
+        width: 75%;
+        gap: 3.5rem;
+    }
+    
+    .section-subsceibe p {
+        font-size: 38px;
+        width: 50%;
+        line-height: 58px;
+    }
+    
+    .subsceibe-down {
+        width: 32%;
+        gap: 1rem;
+    }
+    
+    .subsceibe-down button {
+        padding: 1.1rem 2.8rem;
+        font-size: 15px;
+    }
+    
+    .subsceibe-down input {
+        padding: 1.1rem 2.8rem;
+        font-size: 15px;
+    }
+}
+
+/* Standard Desktop (1200px - 1440px) */
+@media screen and (max-width: 1440px) {
+    .subsceibe-down {
+        width: 38%;
+    }
+}
+
+/* Medium Desktop (1024px - 1200px) */
+@media screen and (max-width: 1200px) {
+    .section-subsceibe {
+        width: 85%;
+        gap: 2.8rem;
+    }
+    
+    .section-subsceibe p {
+        font-size: 32px;
+        width: 60%;
+        line-height: 50px;
+    }
+    
+    .subsceibe-down {
+        width: 42%;
+    }
+    
+    .subsceibe-down button {
+        padding: 0.9rem 2.2rem;
+        font-size: 14px;
+    }
+    
+    .subsceibe-down input {
+        padding: 0.9rem 2.2rem;
+        font-size: 13px;
+    }
+}
+
+/* Small Desktop / Large Tablet (900px - 1024px) */
+@media screen and (max-width: 1024px) {
+    .section-subsceibe {
+        width: 88%;
+        gap: 2.5rem;
+    }
+    
+    .section-subsceibe p {
+        font-size: 28px;
+        width: 65%;
+        line-height: 44px;
+    }
+    
+    .subsceibe-down {
+        width: 50%;
+        gap: 0.8rem;
+    }
+    
+    .subsceibe-down button {
+        padding: 0.8rem 2rem;
+        font-size: 13px;
+    }
+    
+    .subsceibe-down input {
+        padding: 0.8rem 2rem;
+        font-size: 13px;
+    }
+}
+
+/* Tablet (768px - 900px) */
+@media screen and (max-width: 900px) {
+    .section-subsceibe {
+        width: 90%;
+        gap: 2.2rem;
+    }
+    
+    .section-subsceibe p {
+        font-size: 26px;
+        width: 75%;
+        line-height: 40px;
+    }
+    
+    .subsceibe-down {
+        width: 60%;
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .subsceibe-down button {
+        width: 100%;
+        padding: 0.9rem 2rem;
+        font-size: 14px;
+    }
+    
+    .subsceibe-down input {
+        width: 100%;
+        padding: 0.9rem 2rem;
+        font-size: 13px;
+        text-align: center;
+    }
+}
+
+/* Mobile Landscape / Small Tablet (600px - 768px) */
+@media screen and (max-width: 768px) {
+    .section-subsceibe {
+        width: 92%;
+        gap: 2rem;
+    }
+    
+    .section-subsceibe p {
+        font-size: 24px;
+        width: 80%;
+        line-height: 36px;
+    }
+    
+    .subsceibe-down {
+        width: 70%;
+        gap: 1rem;
+    }
+    
+    .subsceibe-down button {
+        padding: 0.85rem 1.8rem;
+        font-size: 13px;
+    }
+    
+    .subsceibe-down input {
+        padding: 0.85rem 1.8rem;
+        font-size: 12px;
+    }
+}
+
+/* Mobile Portrait (480px - 600px) */
+@media screen and (max-width: 600px) {
+    .section-subsceibe {
+        width: 94%;
+        gap: 1.8rem;
+    }
+    
+    .section-subsceibe p {
+        font-size: 22px;
+        width: 85%;
+        line-height: 34px;
+        font-weight: 600;
+    }
+    
+    .subsceibe-down {
+        width: 80%;
+        gap: 0.9rem;
+    }
+    
+    .subsceibe-down button {
+        padding: 0.8rem 1.5rem;
+        font-size: 13px;
+        border-radius: 5px;
+    }
+    
+    .subsceibe-down input {
+        padding: 0.8rem 1.5rem;
+        font-size: 12px;
+        border-radius: 5px;
+    }
+}
+
+/* Small Mobile (375px - 480px) */
+@media screen and (max-width: 480px) {
+    .section-subsceibe {
+        width: 96%;
+        gap: 1.5rem;
+    }
+    
+    .section-subsceibe p {
+        font-size: 20px;
+        width: 90%;
+        line-height: 30px;
+        font-weight: 600;
+    }
+    
+    .subsceibe-down {
+        width: 90%;
+        gap: 0.8rem;
+    }
+    
+    .subsceibe-down button {
+        padding: 0.75rem 1.3rem;
+        font-size: 12px;
+    }
+    
+    .subsceibe-down input {
+        padding: 0.75rem 1.3rem;
+        font-size: 11px;
+    }
+}
+
+/* Extra Small Mobile (up to 375px) */
+@media screen and (max-width: 375px) {
+    .section-subsceibe {
+        width: 98%;
+        gap: 1.3rem;
+    }
+    
+    .section-subsceibe p {
+        font-size: 18px;
+        width: 95%;
+        line-height: 28px;
+        font-weight: 600;
+    }
+    
+    .subsceibe-down {
+        width: 95%;
+        gap: 0.7rem;
+    }
+    
+    .subsceibe-down button {
+        padding: 0.7rem 1.2rem;
+        font-size: 11px;
+        border-radius: 4px;
+    }
+    
+    .subsceibe-down input {
+        padding: 0.7rem 1.2rem;
+        font-size: 10px;
+        border-radius: 4px;
+    }
+}
+
+/* Landscape Mode Adjustment for Mobile Devices */
+@media screen and (max-height: 600px) and (orientation: landscape) {
+    .section-subsceibe {
+        gap: 1.5rem;
+    }
+    
+    .section-subsceibe p {
+        font-size: 20px;
+        line-height: 30px;
+    }
+    
+    .subsceibe-down {
+        flex-direction: row;
+        width: 60%;
+    }
+}
