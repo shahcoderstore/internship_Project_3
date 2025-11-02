@@ -1,6 +1,7 @@
 import React from 'react'
 import "../StylesCSS/Maincon.css"
 import { IoIosPlay } from "react-icons/io";
+import image from "../../src/assets/Image.png"
 function Maincon() {
     return (
         <section className='section-main'>
@@ -31,7 +32,7 @@ function Maincon() {
                 </div>
                 <div className="right-main">
 
-                    <img src="../../src/assets/Image.png" alt="" srcset="" />
+                    <img src={image} alt="" srcset="" />
                 </div>
             </div>
         </section>
